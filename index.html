@@ -1,0 +1,1719 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="POWER HOUSE — International-standard gym &amp; fitness club featuring elite coaching, modern equipment, interactive fitness calculators, and BENZ AI, your personal fitness assistant." />
+  <title>POWER HOUSE | Build Your Strongest Version &amp; BENZ AI</title>
+
+  <!-- Google Fonts: Bold Display + Clean Modern UI -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;500;600;700;800&family=Oswald:wght@500;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- ================= PRELOADER ================= -->
+  <div id="preloader" class="preloader" aria-hidden="true">
+    <div class="preloader-inner">
+      <div class="preloader-emblem">
+        <span class="emblem-pulse"></span>
+        <svg viewBox="0 0 64 64" width="44" height="44" fill="none" aria-hidden="true">
+          <path d="M8 24H14V40H8V24ZM16 18H22V46H16V18ZM22 29H42V35H22V29ZM42 18H48V46H42V18ZM50 24H56V40H50V24Z" fill="currentColor"/>
+        </svg>
+      </div>
+      <div class="preloader-brand">POWER <span>HOUSE</span></div>
+      <div class="preloader-bar"><div class="preloader-progress"></div></div>
+      <p class="preloader-sub">LOADING PERFORMANCE ENGINE...</p>
+    </div>
+  </div>
+
+  <!-- ================= STICKY NAVIGATION ================= -->
+  <header id="header" class="site-header">
+    <nav class="navbar container" aria-label="Primary Navigation">
+      <a href="#home" class="brand-logo" aria-label="POWER HOUSE Home">
+        <span class="brand-icon" aria-hidden="true">
+          <svg viewBox="0 0 40 40" width="28" height="28" fill="none">
+            <rect x="2" y="14" width="4" height="12" rx="1" fill="currentColor"/>
+            <rect x="7" y="9" width="5" height="22" rx="1.2" fill="currentColor"/>
+            <rect x="12" y="17.5" width="16" height="5" fill="#ffffff"/>
+            <rect x="28" y="9" width="5" height="22" rx="1.2" fill="currentColor"/>
+            <rect x="34" y="14" width="4" height="12" rx="1" fill="currentColor"/>
+          </svg>
+        </span>
+        <span class="brand-text">POWER <span>HOUSE</span></span>
+      </a>
+
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#home" class="nav-link active">Home</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#programs" class="nav-link">Programs</a></li>
+        <li><a href="#trainers" class="nav-link">Trainers</a></li>
+        <li><a href="#membership" class="nav-link">Membership</a></li>
+        <li><a href="#facilities" class="nav-link">Facilities</a></li>
+        <li><a href="#timetable" class="nav-link">Timetable</a></li>
+        <li><a href="#nutrition" class="nav-link">Nutrition</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+        <li>
+          <a href="#benz-ai" class="nav-link nav-benz" data-open-benz="true">
+            <span class="benz-dot" aria-hidden="true"></span>BENZ AI
+          </a>
+        </li>
+      </ul>
+
+      <div class="nav-actions">
+        <a href="#membership" class="btn btn-primary btn-sm nav-join-btn">Join Now</a>
+        <button id="mobile-menu-toggle" class="mobile-toggle" aria-label="Toggle Menu" aria-expanded="false" aria-controls="mobile-drawer">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </nav>
+
+    <!-- Mobile Navigation Drawer -->
+    <div id="mobile-drawer" class="mobile-drawer" aria-hidden="true">
+      <ul class="mobile-nav-list">
+        <li><a href="#home" class="mobile-nav-link">Home</a></li>
+        <li><a href="#about" class="mobile-nav-link">About</a></li>
+        <li><a href="#programs" class="mobile-nav-link">Programs</a></li>
+        <li><a href="#trainers" class="mobile-nav-link">Trainers</a></li>
+        <li><a href="#membership" class="mobile-nav-link">Membership</a></li>
+        <li><a href="#facilities" class="mobile-nav-link">Facilities</a></li>
+        <li><a href="#timetable" class="mobile-nav-link">Timetable</a></li>
+        <li><a href="#calculators" class="mobile-nav-link">Calculators</a></li>
+        <li><a href="#nutrition" class="mobile-nav-link">Nutrition</a></li>
+        <li><a href="#contact" class="mobile-nav-link">Contact</a></li>
+        <li><a href="#benz-ai" class="mobile-nav-link mobile-benz-link" data-open-benz="true">BENZ AI Assistant</a></li>
+      </ul>
+      <div class="mobile-drawer-footer">
+        <a href="#membership" class="btn btn-primary btn-full mobile-nav-link">Join Now</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ================= HERO SECTION ================= -->
+    <section id="home" class="hero-section">
+      <div class="hero-bg">
+        <img
+          src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&fit=crop&w=1920&q=80"
+          alt="POWER HOUSE dark modern fitness gym floor with barbells and dramatic lighting"
+          class="hero-img"
+        />
+        <div class="hero-overlay"></div>
+        <div class="hero-grid-glow" aria-hidden="true"></div>
+      </div>
+
+      <div class="container hero-content">
+        <div class="hero-badge reveal">
+          <span class="pulse-red"></span>
+          <span>ELITE STRENGTH &bull; CONDITIONING &bull; BENZ AI COACHING</span>
+        </div>
+
+        <h1 class="hero-title reveal">
+          BUILD YOUR <span class="text-red">STRONGEST</span> VERSION.
+        </h1>
+
+        <p class="hero-subtitle reveal">
+          Welcome to <strong>POWER HOUSE</strong> — an international-standard athletic training sanctuary engineered with competition-grade equipment, science-backed coaching, and <strong>BENZ AI</strong>, your 24/7 personal fitness assistant.
+        </p>
+
+        <div class="hero-cta reveal">
+          <a href="#membership" class="btn btn-primary btn-lg">
+            <span>Join Now</span>
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+          </a>
+          <a href="#programs" class="btn btn-outline btn-lg">Explore Programs</a>
+          <button type="button" class="btn btn-dark-glow btn-lg open-benz-trigger">
+            <span class="ai-spark" aria-hidden="true">&#10022;</span> Ask BENZ AI
+          </button>
+        </div>
+
+        <div class="hero-stats reveal">
+          <div class="stat-card">
+            <div class="stat-number"><span class="counter" data-target="5200">0</span>+</div>
+            <div class="stat-label">Active Members</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-number"><span class="counter" data-target="28">0</span>+</div>
+            <div class="stat-label">Certified Trainers</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-number"><span class="counter" data-target="14">0</span>+</div>
+            <div class="stat-label">Years Experience</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-number"><span class="counter" data-target="45">0</span>+</div>
+            <div class="stat-label">Weekly Sessions</div>
+          </div>
+        </div>
+      </div>
+
+      <a href="#about" class="scroll-indicator" aria-label="Scroll to About Section">
+        <span>SCROLL</span>
+        <div class="scroll-line"></div>
+      </a>
+    </section>
+
+    <!-- ================= ABOUT SECTION ================= -->
+    <section id="about" class="section about-section">
+      <div class="container">
+        <div class="about-grid">
+          <div class="about-visual reveal">
+            <div class="about-img-main">
+              <img
+                src="https://images.unsplash.com/photo-1517836357463-d25dfeac3438?auto=format&fit=crop&w=1000&q=80"
+                alt="Athlete lifting heavy barbell inside POWER HOUSE"
+                loading="lazy"
+              />
+              <div class="about-exp-badge">
+                <span class="exp-years">14+</span>
+                <span class="exp-text">Years Forging Champions</span>
+              </div>
+            </div>
+            <div class="about-img-accent">
+              <img
+                src="https://images.unsplash.com/photo-1571019614242-c5c5dee9f50b?auto=format&fit=crop&w=700&q=80"
+                alt="Personal training coach guiding form"
+                loading="lazy"
+              />
+            </div>
+          </div>
+
+          <div class="about-content reveal">
+            <span class="section-eyebrow">ABOUT POWER HOUSE</span>
+            <h2 class="section-title">WHERE RAW GRIT MEETS <span class="text-red">PRECISION SCIENCE</span></h2>
+            <p class="section-lead">
+              POWER HOUSE was founded with a singular ambition: to replace overcrowded, uninspiring gyms with a world-class performance environment where beginners and elite athletes alike unlock measurable strength, resilience, and confidence.
+            </p>
+
+            <div class="mission-vision-grid">
+              <div class="mv-card">
+                <div class="mv-icon" aria-hidden="true">&#9889;</div>
+                <h3>Our Mission</h3>
+                <p>To empower every member with structured training, calibrated equipment, smart nutrition, and accessible AI fitness guidance through BENZ.</p>
+              </div>
+              <div class="mv-card">
+                <div class="mv-icon" aria-hidden="true">&#127919;</div>
+                <h3>Our Vision</h3>
+                <p>To set the international benchmark for modern strength &amp; conditioning clubs where technology, coaching, and community converge.</p>
+              </div>
+            </div>
+
+            <div class="why-choose-box">
+              <h3>Why Choose POWER HOUSE?</h3>
+              <ul class="why-list">
+                <li><strong>Olympic &amp; Biomechanical Equipment:</strong> Calibrated Eleiko-style racks, turf lanes, and precision cable stations.</li>
+                <li><strong>Certified Transformation Coaches:</strong> Specialists in hypertrophy, fat loss, athletic conditioning, and injury-safe mobility.</li>
+                <li><strong>HYBRID AI + Human Support:</strong> Instant workout and macro clarity from BENZ AI backed by live coaches on the floor.</li>
+                <li><strong>Recovery &amp; Hygiene Standard:</strong> Hospital-grade sanitization, luxury locker suites, and climate-controlled zones.</li>
+              </ul>
+            </div>
+
+            <div class="about-actions">
+              <a href="#facilities" class="btn btn-primary">Explore Facilities</a>
+              <a href="#booking" class="btn btn-outline">Book Free Trial</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= FITNESS PROGRAMS ================= -->
+    <section id="programs" class="section section-dark programs-section">
+      <div class="container">
+        <div class="section-header center reveal">
+          <span class="section-eyebrow">TRAINING DISCIPLINES</span>
+          <h2 class="section-title">ELITE FITNESS <span class="text-red">PROGRAMS</span></h2>
+          <p class="section-subtitle">
+            14 structured training tracks designed for every fitness level — from absolute beginners to competitive strength athletes.
+          </p>
+        </div>
+
+        <div class="filter-bar reveal" role="tablist" aria-label="Filter Fitness Programs">
+          <button class="filter-btn active" data-filter="all">All Programs (14)</button>
+          <button class="filter-btn" data-filter="strength">Strength &amp; Muscle</button>
+          <button class="filter-btn" data-filter="conditioning">Cardio &amp; Conditioning</button>
+          <button class="filter-btn" data-filter="mind">Mind &amp; Movement</button>
+          <button class="filter-btn" data-filter="goal">Goal &amp; Level Tracks</button>
+        </div>
+
+        <div class="programs-grid" id="programs-grid">
+          <!-- 1. Weight Training -->
+          <article class="program-card reveal" data-category="strength" data-program="weight-training">
+            <div class="program-img-wrap">
+              <img src="https://images.unsplash.com/photo-1581009146145-b5ef050c2e1e?auto=format&fit=crop&w=800&q=80" alt="Weight Training at POWER HOUSE" loading="lazy" />
+              <span class="program-badge">Strength</span>
+            </div>
+            <div class="program-body">
+              <h3>Weight Training</h3>
+              <p>Progressive resistance workouts using free weights, barbells, and selectorized machines for total-body tone and joint stability.</p>
+              <div class="program-meta"><span>45–60 min</span><span>All Levels</span></div>
+              <button class="btn btn-card learn-more-btn" data-program-id="weight-training">Learn More</button>
+            </div>
+          </article>
+
+          <!-- 2. Strength Training -->
+          <article class="program-card reveal" data-category="strength" data-program="strength-training">
+            <div class="program-img-wrap">
+              <img src="https://images.unsplash.com/photo-1526506118085-60ce8714f8c5?auto=format&fit=crop&w=800&q=80" alt="Strength Training barbell squat" loading="lazy" />
+              <span class="program-badge">Power</span>
+            </div>
+            <div class="program-body">
+              <h3>Strength Training</h3>
+              <p>Compound-lift mastery focusing on squat, bench press, deadlift, and overhead mechanics to maximize raw force output.</p>
+              <div class="program-meta"><span>60 min</span><span>Intermediate+</span></div>
+              <button class="btn btn-card learn-more-btn" data-program-id="strength-training">Learn More</button>
+            </div>
+          </article>
+
+          <!-- 3. Bodybuilding -->
+          <article class="program-card reveal" data-category="strength" data-program="bodybuilding">
+            <div class="program-img-wrap">
+              <img src="https://images.unsplash.com/photo-1583454110551-21f2fa2afe61?auto=format&fit=crop&w=800&q=80" alt="Bodybuilding hypertrophy training" loading="lazy" />
+              <span class="program-badge">Hypertrophy</span>
+            </div>
+            <div class="program-body">
+              <h3>Bodybuilding</h3>
+              <p>High-precision hypertrophy splits targeting symmetry, muscle density, time under tension, and contest-ready conditioning.</p>
+              <div class="program-meta"><span>60–75 min</span><span>Intermediate+</span></div>
+              <button class="btn btn-card learn-more-btn" data-program-id="bodybuilding">Learn More</button>
+            </div>
+          </article>
+
+          <!-- 4. Cardio Training -->
+          <article class="program-card reveal" data-category="conditioning" data-program="cardio-training">
+            <div class="program-img-wrap">
+              <img src="https://images.unsplash.com/photo-1538805060514-97d9cc17730c?auto=format&fit=crop&w=800&q=80" alt="Cardio Training endurance zone" loading="lazy" />
+              <span class="program-badge">Endurance</span>
+            </div>
+            <div class="program-body">
+              <h3>Cardio Training</h3>
+              <p>Heart-rate zone conditioning across curved treadmills, rowers, ski-ergs, and assault bikes to elevate VO2 max and stamina.</p>
+              <div class="program-meta"><span>40–50 min</span><span>All Levels</span></div>
+              <button class="btn btn-card learn-more-btn" data-program-id="cardio-training">Learn More</button>
+            </div>
+          </article>
+
+          <!-- 5. HIIT -->
+          <article class="program-card reveal" data-category="conditioning" data-program="hiit">
+            <div class="program-img-wrap">
+              <img src="https://images.unsplash.com/photo-1599058917212-d750089bc07e?auto=format&fit=crop&w=800&q=80" alt="HIIT High Intensity Interval Training" loading="lazy" />
+              <span class="program-badge">Fat Burn</span>
+            </div>
+            <div class="program-body">
+              <h3>HIIT</h3>
+              <p>Explosive high-intensity intervals paired with active recovery bursts designed to torch calories and trigger EPOC afterburn.</p>
+              <div class="program-meta"><span>35–45 min</span><span>Moderate–High</span></div>
+              <button class="btn btn-card learn-more-btn" data-program-id="hiit">Learn More</button>
+            </div>
+          </article>
+
+          <!-- 6. CrossFit -->
+          <article class="program-card reveal" data-category="conditioning" data-program="crossfit">
+            <div class="program-img-wrap">
+              <img src="https://images.unsplash.com/photo-1517963879433-6ad2b056d712?auto=format&fit=crop&w=800&q=80" alt="CrossFit functional metabolic conditioning" loading="lazy" />
+              <span class="program-badge">Athletic</span>
+            </div>
+            <div class="program-body">
+              <h3>CrossFit</h3>
+              <p>Varied daily WODs blending Olympic weightlifting, gymnastics, sled pushes, and metabolic conditioning in a team atmosphere.</p>
+              <div class="program-meta"><span>60 min</span><span>Scalable</span></div>
+              <button class="btn btn-card learn-more-btn" data-program-id="crossfit">Learn More</button>
+            </div>
+          </article>
+
+          <!-- 7. Yoga -->
+          <article class="program-card reveal" data-category="mind" data-program="yoga">
+            <div class="program-img-wrap">
+              <img src="https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?auto=format&fit=crop&w=800&q=80" alt="Power Yoga and mobility studio" loading="lazy" />
+              <span class="program-badge">Mobility</span>
+            </div>
+            <div class="program-body">
+              <h3>Yoga</h3>
+              <p>Athletic vinyasa, breathwork, and deep myofascial mobility sessions to restore posture, flexibility, and mental clarity.</p>
+              <div class="program-meta"><span>50 min</span><span>All Levels</span></div>
+              <button class="btn btn-card learn-more-btn" data-program-id="yoga">Learn More</button>
+            </div>
+          </article>
+
+          <!-- 8. Zumba -->
+          <article class="program-card reveal" data-category="mind" data-program="zumba">
+            <div class="program-img-wrap">
+              <img src="https://images.unsplash.com/photo-1518611012118-696072aa579a?auto=format&fit=crop&w=800&q=80" alt="Zumba high energy group dance workout" loading="lazy" />
+              <span class="program-badge">Dance Cardio</span>
+            </div>
+            <div class="program-body">
+              <h3>Zumba</h3>
+              <p>High-energy rhythm and choreographed cardio sessions that turn calorie burning into an electrifying group fitness party.</p>
+              <div class="program-meta"><span>50 min</span><span>All Levels</span></div>
+              <button class="btn btn-card learn-more-btn" data-program-id="zumba">Learn More</button>
+            </div>
+          </article>
+
+          <!-- 9. Personal Training -->
+          <article class="program-card reveal" data-category="goal" data-program="personal-training">
+            <div class="program-img-wrap">
+              <img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?auto=format&fit=crop&w=800&q=80" alt="1-on-1 Personal Training session" loading="lazy" />
+              <span class="program-badge">1-on-1 VIP</span>
+            </div>
+            <div class="program-body">
+              <h3>Personal Training</h3>
+              <p>Dedicated 1-on-1 coaching with custom periodization, form correction, body composition check-ins, and nutrition alignment.</p>
+              <div class="program-meta"><span>60 min</span><span>Custom</span></div>
+              <button class="btn btn-card learn-more-btn" data-program-id="personal-training">Learn More</button>
+            </div>
+          </article>
+
+          <!-- 10. Functional Training -->
+          <article class="program-card reveal" data-category="conditioning" data-program="functional-training">
+            <div class="program-img-wrap">
+              <img src="https://images.unsplash.com/photo-1541534741688-6078c6bfb5c5?auto=format&fit=crop&w=800&q=80" alt="Functional Training kettlebells and battle ropes" loading="lazy" />
+              <span class="program-badge">Movement</span>
+            </div>
+            <div class="program-body">
+              <h3>Functional Training</h3>
+              <p>Multi-planar movement patterns using kettlebells, TRX, battle ropes, and medicine balls for real-world power and agility.</p>
+              <div class="program-meta"><span>45–55 min</span><span>All Levels</span></div>
+              <button class="btn btn-card learn-more-btn" data-program-id="functional-training">Learn More</button>
+            </div>
+          </article>
+
+          <!-- 11. Weight Loss -->
+          <article class="program-card reveal" data-category="goal" data-program="weight-loss">
+            <div class="program-img-wrap">
+              <img src="https://images.unsplash.com/photo-1518310383802-640c2de311b2?auto=format&fit=crop&w=800&q=80" alt="Weight Loss metabolic transformation program" loading="lazy" />
+              <span class="program-badge">Transformation</span>
+            </div>
+            <div class="program-body">
+              <h3>Weight Loss</h3>
+              <p>Structured fat-loss blueprint combining metabolic resistance circuits, sustainable calorie deficits, and weekly habit coaching.</p>
+              <div class="program-meta"><span>8–12 Weeks</span><span>Goal Track</span></div>
+              <button class="btn btn-card learn-more-btn" data-program-id="weight-loss">Learn More</button>
+            </div>
+          </article>
+
+          <!-- 12. Muscle Building -->
+          <article class="program-card reveal" data-category="strength" data-program="muscle-building">
+            <div class="program-img-wrap">
+              <img src="https://images.unsplash.com/photo-1532384748853-8f54a8f476e2?auto=format&fit=crop&w=800&q=80" alt="Muscle Building lean mass program" loading="lazy" />
+              <span class="program-badge">Lean Mass</span>
+            </div>
+            <div class="program-body">
+              <h3>Muscle Building</h3>
+              <p>Science-backed progressive overload programming paired with high-protein nutrition strategies for quality lean mass gains.</p>
+              <div class="program-meta"><span>12 Weeks</span><span>Goal Track</span></div>
+              <button class="btn btn-card learn-more-btn" data-program-id="muscle-building">Learn More</button>
+            </div>
+          </article>
+
+          <!-- 13. Beginner Training -->
+          <article class="program-card reveal" data-category="goal" data-program="beginner-training">
+            <div class="program-img-wrap">
+              <img src="https://images.unsplash.com/photo-1574680096145-d05b474e2155?auto=format&fit=crop&w=800&q=80" alt="Beginner Training onboarding program" loading="lazy" />
+              <span class="program-badge">Foundation</span>
+            </div>
+            <div class="program-body">
+              <h3>Beginner Training</h3>
+              <p>Supportive onboarding track teaching safe lifting posture, machine setup, breathing rhythm, and sustainable gym confidence.</p>
+              <div class="program-meta"><span>4–6 Weeks</span><span>Beginner</span></div>
+              <button class="btn btn-card learn-more-btn" data-program-id="beginner-training">Learn More</button>
+            </div>
+          </article>
+
+          <!-- 14. Advanced Training -->
+          <article class="program-card reveal" data-category="goal" data-program="advanced-training">
+            <div class="program-img-wrap">
+              <img src="https://images.unsplash.com/photo-1549060279-7e168fcee0c2?auto=format&fit=crop&w=800&q=80" alt="Advanced Athletic Performance Training" loading="lazy" />
+              <span class="program-badge">Pro Level</span>
+            </div>
+            <div class="program-body">
+              <h3>Advanced Training</h3>
+              <p>Periodized peak-performance blocks with velocity tracking, heavy eccentric work, and athletic power peaking for seasoned lifters.</p>
+              <div class="program-meta"><span>75 min</span><span>Advanced</span></div>
+              <button class="btn btn-card learn-more-btn" data-program-id="advanced-training">Learn More</button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= TRAINERS SECTION ================= -->
+    <section id="trainers" class="section trainers-section">
+      <div class="container">
+        <div class="section-header center reveal">
+          <span class="section-eyebrow">COACHING TEAM</span>
+          <h2 class="section-title">MEET OUR ELITE <span class="text-red">TRAINERS</span></h2>
+          <p class="section-subtitle">
+            Certified strength coaches, physique specialists, and conditioning experts committed to your measurable progress.
+          </p>
+        </div>
+
+        <div class="trainers-grid">
+          <article class="trainer-card reveal">
+            <div class="trainer-img-box">
+              <img src="https://images.unsplash.com/photo-1567013127542-490d757e51fc?auto=format&fit=crop&w=700&q=80" alt="Trainer Marcus Vance" loading="lazy" />
+              <span class="trainer-exp">12+ Yrs Exp</span>
+            </div>
+            <div class="trainer-info">
+              <h3>Marcus Vance</h3>
+              <p class="trainer-role">Head of Strength &amp; Bodybuilding</p>
+              <p class="trainer-bio">CSCS-certified strength strategist specializing in compound biomechanics, lean hypertrophy, and contest prep.</p>
+              <button class="btn btn-primary btn-full book-trainer-btn" data-trainer="Marcus Vance — Head of Strength & Bodybuilding">Book Session</button>
+            </div>
+          </article>
+
+          <article class="trainer-card reveal">
+            <div class="trainer-img-box">
+              <img src="https://images.unsplash.com/photo-1594381898411-846e7d193883?auto=format&fit=crop&w=700&q=80" alt="Trainer Elena Rostova" loading="lazy" />
+              <span class="trainer-exp">9+ Yrs Exp</span>
+            </div>
+            <div class="trainer-info">
+              <h3>Elena Rostova</h3>
+              <p class="trainer-role">HIIT, Fat Loss &amp; Functional Coach</p>
+              <p class="trainer-bio">Former national track athlete crafting high-energy metabolic programs and sustainable fat-loss transformations.</p>
+              <button class="btn btn-primary btn-full book-trainer-btn" data-trainer="Elena Rostova — HIIT & Functional Coach">Book Session</button>
+            </div>
+          </article>
+
+          <article class="trainer-card reveal">
+            <div class="trainer-img-box">
+              <img src="https://images.unsplash.com/photo-1534367507873-d2d7e24c797f?auto=format&fit=crop&w=700&q=80" alt="Trainer Vikram Nair" loading="lazy" />
+              <span class="trainer-exp">10+ Yrs Exp</span>
+            </div>
+            <div class="trainer-info">
+              <h3>Vikram Nair</h3>
+              <p class="trainer-role">CrossFit &amp; Athletic Performance</p>
+              <p class="trainer-bio">CrossFit Level 3 coach focused on explosive power, Olympic lifting technique, and competitive endurance.</p>
+              <button class="btn btn-primary btn-full book-trainer-btn" data-trainer="Vikram Nair — CrossFit & Athletic Performance">Book Session</button>
+            </div>
+          </article>
+
+          <article class="trainer-card reveal">
+            <div class="trainer-img-box">
+              <img src="https://images.unsplash.com/photo-1518611012118-696072aa579a?auto=format&fit=crop&w=700&q=80" alt="Trainer Maya Lin" loading="lazy" />
+              <span class="trainer-exp">8+ Yrs Exp</span>
+            </div>
+            <div class="trainer-info">
+              <h3>Maya Lin</h3>
+              <p class="trainer-role">Power Yoga, Mobility &amp; Zumba Lead</p>
+              <p class="trainer-bio">Integrates athletic mobility flows, injury-prevention recovery, and vibrant group cardio classes for total vitality.</p>
+              <button class="btn btn-primary btn-full book-trainer-btn" data-trainer="Maya Lin — Yoga, Mobility & Zumba Lead">Book Session</button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= MEMBERSHIP PLANS ================= -->
+    <section id="membership" class="section section-dark membership-section">
+      <div class="container">
+        <div class="section-header center reveal">
+          <span class="section-eyebrow">FLEXIBLE ACCESS</span>
+          <h2 class="section-title">MEMBERSHIP <span class="text-red">PLANS</span></h2>
+          <p class="section-subtitle">
+            Choose your training tier and billing cycle. Sample pricing is displayed below and can be easily customized before launch.
+          </p>
+        </div>
+
+        <div class="billing-toggle-wrap reveal" role="group" aria-label="Billing Cycle Selector">
+          <button class="billing-btn active" data-cycle="monthly">Monthly</button>
+          <button class="billing-btn" data-cycle="quarterly">Quarterly <span class="save-tag">Save 10%</span></button>
+          <button class="billing-btn" data-cycle="halfyearly">Half-Yearly <span class="save-tag">Save 18%</span></button>
+          <button class="billing-btn" data-cycle="yearly">Yearly <span class="save-tag">Save 25%</span></button>
+        </div>
+
+        <div class="pricing-grid">
+          <!-- Basic Plan -->
+          <article class="pricing-card reveal" data-tier="Basic">
+            <div class="pricing-head">
+              <span class="plan-label">STARTER</span>
+              <h3>Basic</h3>
+              <p class="plan-desc">Essential gym floor access for independent training.</p>
+            </div>
+            <div class="pricing-price">
+              <span class="currency">$</span>
+              <span class="amount" data-monthly="49" data-quarterly="132" data-halfyearly="240" data-yearly="440">49</span>
+              <span class="period" data-period>/ month</span>
+            </div>
+            <p class="sample-rate-note">Sample rate &bull; Editable</p>
+            <ul class="plan-features">
+              <li>&#10003; Full Weight &amp; Cardio Floor Access</li>
+              <li>&#10003; Luxury Locker &amp; Shower Suites</li>
+              <li>&#10003; 1 Onboarding Fitness Assessment</li>
+              <li>&#10003; BENZ AI Fitness Assistant Access</li>
+              <li class="muted">&#10005; Unlimited Group Classes</li>
+              <li class="muted">&#10005; 1-on-1 Personal Coaching</li>
+            </ul>
+            <button class="btn btn-outline btn-full select-plan-btn" data-plan="Basic">Join Now</button>
+          </article>
+
+          <!-- Premium Plan -->
+          <article class="pricing-card featured reveal" data-tier="Premium">
+            <div class="popular-ribbon">MOST POPULAR</div>
+            <div class="pricing-head">
+              <span class="plan-label">PERFORMANCE</span>
+              <h3>Premium</h3>
+              <p class="plan-desc">Complete floor, group classes &amp; structured coaching support.</p>
+            </div>
+            <div class="pricing-price">
+              <span class="currency">$</span>
+              <span class="amount" data-monthly="89" data-quarterly="240" data-halfyearly="438" data-yearly="799">89</span>
+              <span class="period" data-period>/ month</span>
+            </div>
+            <p class="sample-rate-note">Sample rate &bull; Editable</p>
+            <ul class="plan-features">
+              <li>&#10003; Everything in Basic Membership</li>
+              <li>&#10003; Unlimited HIIT, CrossFit, Yoga &amp; Zumba</li>
+              <li>&#10003; Bi-Monthly Body Composition Scan</li>
+              <li>&#10003; Customized Workout &amp; Meal Blueprint</li>
+              <li>&#10003; 2 Personal Training Sessions / Quarter</li>
+              <li>&#10003; Guest Pass (2 Visits / Month)</li>
+            </ul>
+            <button class="btn btn-primary btn-full select-plan-btn" data-plan="Premium">Join Now</button>
+          </article>
+
+          <!-- Elite Plan -->
+          <article class="pricing-card reveal" data-tier="Elite">
+            <div class="pricing-head">
+              <span class="plan-label">VIP ALL-ACCESS</span>
+              <h3>Elite</h3>
+              <p class="plan-desc">Maximum transformation speed with dedicated 1-on-1 coaching.</p>
+            </div>
+            <div class="pricing-price">
+              <span class="currency">$</span>
+              <span class="amount" data-monthly="149" data-quarterly="399" data-halfyearly="730" data-yearly="1340">149</span>
+              <span class="period" data-period>/ month</span>
+            </div>
+            <p class="sample-rate-note">Sample rate &bull; Editable</p>
+            <ul class="plan-features">
+              <li>&#10003; Everything in Premium Membership</li>
+              <li>&#10003; 4 Dedicated Personal Training Sessions / Mo</li>
+              <li>&#10003; Priority Locker &amp; Laundry Service</li>
+              <li>&#10003; Weekly Nutrition &amp; Macro Check-Ins</li>
+              <li>&#10003; Unlimited Guest Passes (Weekends)</li>
+              <li>&#10003; Priority Timetable Spot Reservation</li>
+            </ul>
+            <button class="btn btn-outline btn-full select-plan-btn" data-plan="Elite">Join Now</button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= FACILITIES & GALLERY ================= -->
+    <section id="facilities" class="section facilities-section">
+      <div class="container">
+        <div class="section-header center reveal">
+          <span class="section-eyebrow">WORLD-CLASS INFRASTRUCTURE</span>
+          <h2 class="section-title">FACILITIES &amp; <span class="text-red">GALLERY</span></h2>
+          <p class="section-subtitle">
+            Engineered training zones crafted for focus, safety, and unmatched atmosphere. Click any space to preview.
+          </p>
+        </div>
+
+        <div class="facilities-grid">
+          <figure class="facility-card facility-wide reveal" data-title="Modern Gym Equipment" data-desc="Precision biomechanical plate-loaded machines, cable towers, and smart performance consoles.">
+            <img src="https://images.unsplash.com/photo-1540497077202-7c8a3999166f?auto=format&fit=crop&w=1000&q=80" alt="Modern Gym Equipment row" loading="lazy" />
+            <figcaption class="facility-overlay">
+              <span class="facility-tag">01</span>
+              <h3>Modern Gym Equipment</h3>
+              <p>Biomechanically calibrated machines &amp; smart stations.</p>
+            </figcaption>
+          </figure>
+
+          <figure class="facility-card reveal" data-title="Weight Training Area" data-desc="Competition power racks, Olympic lifting platforms, and dumbbells up to 75 kg.">
+            <img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&fit=crop&w=800&q=80" alt="Weight Training Area with racks" loading="lazy" />
+            <figcaption class="facility-overlay">
+              <span class="facility-tag">02</span>
+              <h3>Weight Training Area</h3>
+              <p>Heavy lifting racks, deadlift platforms &amp; free weights.</p>
+            </figcaption>
+          </figure>
+
+          <figure class="facility-card reveal" data-title="Cardio Section" data-desc="Curved slat-belt treadmills, Concept2 rowers, stair climbers, and spin bikes.">
+            <img src="https://images.unsplash.com/photo-1576678927484-cc907957088c?auto=format&fit=crop&w=800&q=80" alt="Cardio Section with treadmills" loading="lazy" />
+            <figcaption class="facility-overlay">
+              <span class="facility-tag">03</span>
+              <h3>Cardio Section</h3>
+              <p>Endurance rowers, treadmills &amp; assault bikes.</p>
+            </figcaption>
+          </figure>
+
+          <figure class="facility-card reveal" data-title="Personal Training Area" data-desc="Dedicated turf lane, sled track, and private 1-on-1 coaching bays.">
+            <img src="https://images.unsplash.com/photo-1571902943202-507ec2618e8f?auto=format&fit=crop&w=800&q=80" alt="Personal Training Area turf" loading="lazy" />
+            <figcaption class="facility-overlay">
+              <span class="facility-tag">04</span>
+              <h3>Personal Training Area</h3>
+              <p>Private coaching turf, sleds &amp; assessment studio.</p>
+            </figcaption>
+          </figure>
+
+          <figure class="facility-card reveal" data-title="Group Workout Space" data-desc="Acoustically tuned studio with sprung floors for HIIT, Zumba, Yoga, and CrossFit WODs.">
+            <img src="https://images.unsplash.com/photo-1518611012118-696072aa579a?auto=format&fit=crop&w=800&q=80" alt="Group Workout Space" loading="lazy" />
+            <figcaption class="facility-overlay">
+              <span class="facility-tag">05</span>
+              <h3>Group Workout Space</h3>
+              <p>Dynamic studio for HIIT, Yoga, Zumba &amp; team WODs.</p>
+            </figcaption>
+          </figure>
+
+          <figure class="facility-card reveal" data-title="Locker Rooms" data-desc="Digital PIN-secured matte-black lockers, grooming bars, and spacious changing lounges.">
+            <img src="https://images.unsplash.com/photo-1595078475328-1ab05d0a6a0e?auto=format&fit=crop&w=800&q=80" alt="Clean modern gym locker rooms" loading="lazy" />
+            <figcaption class="facility-overlay">
+              <span class="facility-tag">06</span>
+              <h3>Locker Rooms</h3>
+              <p>Smart digital lockers &amp; climate-controlled suites.</p>
+            </figcaption>
+          </figure>
+
+          <figure class="facility-card facility-wide reveal" data-title="Shower Facilities" data-desc="Private rainfall shower cubicles, towel service, and spotless post-workout refresh stations.">
+            <img src="https://images.unsplash.com/photo-1584622650111-993a426fbf0a?auto=format&fit=crop&w=1000&q=80" alt="Premium shower facilities" loading="lazy" />
+            <figcaption class="facility-overlay">
+              <span class="facility-tag">07</span>
+              <h3>Shower Facilities</h3>
+              <p>Private spa-grade rainfall showers &amp; fresh amenities.</p>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= WORKOUT TIMETABLE ================= -->
+    <section id="timetable" class="section section-dark timetable-section">
+      <div class="container">
+        <div class="section-header center reveal">
+          <span class="section-eyebrow">WEEKLY SCHEDULE</span>
+          <h2 class="section-title">WORKOUT <span class="text-red">TIMETABLE</span></h2>
+          <p class="section-subtitle">
+            Plan your training week across morning, midday, and evening power blocks. Select a day on mobile or view the full weekly schedule.
+          </p>
+        </div>
+
+        <div class="timetable-day-tabs reveal" id="timetable-day-tabs" role="tablist" aria-label="Select Timetable Day">
+          <button class="day-tab active" data-day="all">Full Week</button>
+          <button class="day-tab" data-day="Monday">Mon</button>
+          <button class="day-tab" data-day="Tuesday">Tue</button>
+          <button class="day-tab" data-day="Wednesday">Wed</button>
+          <button class="day-tab" data-day="Thursday">Thu</button>
+          <button class="day-tab" data-day="Friday">Fri</button>
+          <button class="day-tab" data-day="Saturday">Sat</button>
+          <button class="day-tab" data-day="Sunday">Sun</button>
+        </div>
+
+        <div class="timetable-container reveal" id="timetable-container">
+          <!-- Populated cleanly & responsively by script.js with fallback HTML table below -->
+          <noscript>
+            <p class="demo-note">Enable JavaScript to use interactive timetable filters.</p>
+          </noscript>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= FITNESS CALCULATORS ================= -->
+    <section id="calculators" class="section calculators-section">
+      <div class="container">
+        <div class="section-header center reveal">
+          <span class="section-eyebrow">SMART METRICS</span>
+          <h2 class="section-title">FITNESS <span class="text-red">CALCULATORS</span></h2>
+          <p class="section-subtitle">
+            Calculate your key body and nutrition metrics instantly. Use these numbers as starting estimates for your training plan.
+          </p>
+        </div>
+
+        <div class="calc-shell reveal">
+          <div class="calc-tabs" role="tablist" aria-label="Fitness Calculator Selector">
+            <button class="calc-tab active" data-calc="bmi">BMI Calculator</button>
+            <button class="calc-tab" data-calc="bmr">BMR Calculator</button>
+            <button class="calc-tab" data-calc="calories">Daily Calorie Calculator</button>
+            <button class="calc-tab" data-calc="ideal">Ideal Weight Calculator</button>
+            <button class="calc-tab" data-calc="water">Daily Water Intake</button>
+          </div>
+
+          <div class="calc-body">
+            <!-- 1. BMI Calculator -->
+            <div class="calc-panel active" id="calc-bmi">
+              <div class="calc-grid">
+                <form class="calc-form" id="form-bmi" novalidate>
+                  <h3>Body Mass Index (BMI)</h3>
+                  <p class="calc-desc">Measures weight relative to height to estimate general weight category.</p>
+                  <div class="form-row">
+                    <div class="form-group">
+                      <label for="bmi-height">Height (cm)</label>
+                      <input type="number" id="bmi-height" placeholder="e.g. 175" min="100" max="250" step="0.1" required />
+                    </div>
+                    <div class="form-group">
+                      <label for="bmi-weight">Weight (kg)</label>
+                      <input type="number" id="bmi-weight" placeholder="e.g. 72" min="25" max="300" step="0.1" required />
+                    </div>
+                  </div>
+                  <div class="form-error" id="bmi-error" role="alert"></div>
+                  <button type="submit" class="btn btn-primary">Calculate BMI</button>
+                </form>
+                <div class="calc-result-box" id="bmi-result">
+                  <span class="result-placeholder">Enter your height and weight to view your BMI estimate.</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- 2. BMR Calculator -->
+            <div class="calc-panel" id="calc-bmr">
+              <div class="calc-grid">
+                <form class="calc-form" id="form-bmr" novalidate>
+                  <h3>Basal Metabolic Rate (BMR)</h3>
+                  <p class="calc-desc">Estimates calories burned daily at complete rest (Mifflin-St Jeor equation).</p>
+                  <div class="form-row">
+                    <div class="form-group">
+                      <label for="bmr-gender">Gender</label>
+                      <select id="bmr-gender" required>
+                        <option value="male">Male</option>
+                        <option value="female">Female</option>
+                      </select>
+                    </div>
+                    <div class="form-group">
+                      <label for="bmr-age">Age (years)</label>
+                      <input type="number" id="bmr-age" placeholder="e.g. 26" min="14" max="100" required />
+                    </div>
+                  </div>
+                  <div class="form-row">
+                    <div class="form-group">
+                      <label for="bmr-height">Height (cm)</label>
+                      <input type="number" id="bmr-height" placeholder="e.g. 175" min="100" max="250" step="0.1" required />
+                    </div>
+                    <div class="form-group">
+                      <label for="bmr-weight">Weight (kg)</label>
+                      <input type="number" id="bmr-weight" placeholder="e.g. 72" min="25" max="300" step="0.1" required />
+                    </div>
+                  </div>
+                  <div class="form-error" id="bmr-error" role="alert"></div>
+                  <button type="submit" class="btn btn-primary">Calculate BMR</button>
+                </form>
+                <div class="calc-result-box" id="bmr-result">
+                  <span class="result-placeholder">Enter your details to estimate your resting daily calorie burn.</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- 3. Daily Calorie Calculator -->
+            <div class="calc-panel" id="calc-calories">
+              <div class="calc-grid">
+                <form class="calc-form" id="form-calories" novalidate>
+                  <h3>Daily Calorie &amp; Macro Calculator (TDEE)</h3>
+                  <p class="calc-desc">Calculates maintenance, fat-loss, and muscle-gain calorie targets based on activity.</p>
+                  <div class="form-row">
+                    <div class="form-group">
+                      <label for="cal-gender">Gender</label>
+                      <select id="cal-gender" required>
+                        <option value="male">Male</option>
+                        <option value="female">Female</option>
+                      </select>
+                    </div>
+                    <div class="form-group">
+                      <label for="cal-age">Age (years)</label>
+                      <input type="number" id="cal-age" placeholder="e.g. 26" min="14" max="100" required />
+                    </div>
+                  </div>
+                  <div class="form-row">
+                    <div class="form-group">
+                      <label for="cal-height">Height (cm)</label>
+                      <input type="number" id="cal-height" placeholder="e.g. 175" min="100" max="250" step="0.1" required />
+                    </div>
+                    <div class="form-group">
+                      <label for="cal-weight">Weight (kg)</label>
+                      <input type="number" id="cal-weight" placeholder="e.g. 72" min="25" max="300" step="0.1" required />
+                    </div>
+                  </div>
+                  <div class="form-row">
+                    <div class="form-group">
+                      <label for="cal-activity">Activity Level</label>
+                      <select id="cal-activity" required>
+                        <option value="1.2">Sedentary (Desk job, minimal exercise)</option>
+                        <option value="1.375">Lightly Active (1–3 workouts/week)</option>
+                        <option value="1.55" selected>Moderately Active (3–5 workouts/week)</option>
+                        <option value="1.725">Very Active (6–7 hard workouts/week)</option>
+                        <option value="1.9">Athlete (2x daily training)</option>
+                      </select>
+                    </div>
+                    <div class="form-group">
+                      <label for="cal-goal">Primary Goal</label>
+                      <select id="cal-goal" required>
+                        <option value="loss">Weight / Fat Loss (-500 kcal)</option>
+                        <option value="maintain" selected>Maintenance</option>
+                        <option value="gain">Lean Muscle Gain (+300 kcal)</option>
+                      </select>
+                    </div>
+                  </div>
+                  <div class="form-error" id="cal-error" role="alert"></div>
+                  <button type="submit" class="btn btn-primary">Calculate Daily Calories</button>
+                </form>
+                <div class="calc-result-box" id="cal-result">
+                  <span class="result-placeholder">Enter your profile and activity level to calculate daily calorie targets.</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- 4. Ideal Weight Calculator -->
+            <div class="calc-panel" id="calc-ideal">
+              <div class="calc-grid">
+                <form class="calc-form" id="form-ideal" novalidate>
+                  <h3>Ideal Weight Calculator</h3>
+                  <p class="calc-desc">Provides an estimated healthy body weight range using Devine formula &amp; healthy BMI bounds.</p>
+                  <div class="form-row">
+                    <div class="form-group">
+                      <label for="ideal-gender">Gender</label>
+                      <select id="ideal-gender" required>
+                        <option value="male">Male</option>
+                        <option value="female">Female</option>
+                      </select>
+                    </div>
+                    <div class="form-group">
+                      <label for="ideal-height">Height (cm)</label>
+                      <input type="number" id="ideal-height" placeholder="e.g. 175" min="120" max="240" step="0.1" required />
+                    </div>
+                  </div>
+                  <div class="form-error" id="ideal-error" role="alert"></div>
+                  <button type="submit" class="btn btn-primary">Estimate Ideal Weight</button>
+                </form>
+                <div class="calc-result-box" id="ideal-result">
+                  <span class="result-placeholder">Select gender and height to view your estimated ideal weight range.</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- 5. Daily Water Intake Calculator -->
+            <div class="calc-panel" id="calc-water">
+              <div class="calc-grid">
+                <form class="calc-form" id="form-water" novalidate>
+                  <h3>Daily Water Intake Calculator</h3>
+                  <p class="calc-desc">Estimates optimal daily hydration based on body weight and workout duration.</p>
+                  <div class="form-row">
+                    <div class="form-group">
+                      <label for="water-weight">Weight (kg)</label>
+                      <input type="number" id="water-weight" placeholder="e.g. 72" min="25" max="300" step="0.1" required />
+                    </div>
+                    <div class="form-group">
+                      <label for="water-workout">Daily Workout (minutes)</label>
+                      <input type="number" id="water-workout" placeholder="e.g. 60" min="0" max="360" required />
+                    </div>
+                  </div>
+                  <div class="form-group">
+                    <label for="water-climate">Environment / Sweat Rate</label>
+                    <select id="water-climate" required>
+                      <option value="0">Normal Indoor / Air-Conditioned</option>
+                      <option value="0.4">Warm Climate / High Sweat</option>
+                      <option value="0.7">Hot / Intense Endurance</option>
+                    </select>
+                  </div>
+                  <div class="form-error" id="water-error" role="alert"></div>
+                  <button type="submit" class="btn btn-primary">Calculate Water Intake</button>
+                </form>
+                <div class="calc-result-box" id="water-result">
+                  <span class="result-placeholder">Enter your weight and workout duration for daily hydration guidance.</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="calc-disclaimer">
+            <strong>Disclaimer:</strong> All calculator outputs are mathematical estimates for general fitness planning only and do <strong>not</strong> constitute medical advice. Individual muscle mass, genetics, and health conditions vary. Consult a physician or registered dietitian before starting any intensive diet or training regimen.
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= NUTRITION SECTION ================= -->
+    <section id="nutrition" class="section section-dark nutrition-section">
+      <div class="container">
+        <div class="section-header center reveal">
+          <span class="section-eyebrow">FUEL YOUR PERFORMANCE</span>
+          <h2 class="section-title">SPORTS <span class="text-red">NUTRITION</span> HUB</h2>
+          <p class="section-subtitle">
+            Structured vegetarian &amp; non-vegetarian meal guides, protein sources, fat-loss &amp; muscle-building tips, and hydration standards.
+          </p>
+        </div>
+
+        <div class="nutrition-controls reveal">
+          <button class="nutri-tab active" data-nutri="meal-plans">Healthy Meal Plans</button>
+          <button class="nutri-tab" data-nutri="protein-foods">Protein-Rich Foods</button>
+          <button class="nutri-tab" data-nutri="goal-tips">Weight Loss &amp; Muscle Gain Tips</button>
+          <button class="nutri-tab" data-nutri="hydration">Hydration Guidance</button>
+        </div>
+
+        <!-- Meal Plans Panel -->
+        <div class="nutri-panel active reveal" id="nutri-meal-plans">
+          <div class="diet-switch-bar">
+            <span>Select Diet Preference:</span>
+            <div class="diet-pills">
+              <button class="diet-pill active" data-diet="all">Show Both</button>
+              <button class="diet-pill" data-diet="veg">Vegetarian</button>
+              <button class="diet-pill" data-diet="nonveg">Non-Vegetarian</button>
+            </div>
+          </div>
+
+          <div class="nutri-cards-grid">
+            <article class="nutri-card" data-diet-type="veg">
+              <span class="nutri-badge veg-badge">Vegetarian &bull; Balanced / Muscle</span>
+              <h3>Plant &amp; Dairy Power Day</h3>
+              <ul class="meal-list">
+                <li><strong>Breakfast:</strong> Oats cooked in milk/soy milk with chia seeds, banana &amp; 1 scoop whey/plant protein.</li>
+                <li><strong>Lunch:</strong> Grilled paneer (150g) or tofu tikka, brown rice, mixed dal &amp; crunchy cucumber salad.</li>
+                <li><strong>Pre-Workout:</strong> Black coffee + 1 apple with natural peanut butter.</li>
+                <li><strong>Dinner:</strong> Quinoa or 2 multigrain rotis, sautéed chickpeas, broccoli &amp; low-fat Greek yogurt.</li>
+              </ul>
+            </article>
+
+            <article class="nutri-card" data-diet-type="nonveg">
+              <span class="nutri-badge nonveg-badge">Non-Vegetarian &bull; Lean Gain</span>
+              <h3>High-Protein Athlete Day</h3>
+              <ul class="meal-list">
+                <li><strong>Breakfast:</strong> 3 whole eggs + 3 egg whites scramble, 2 whole-grain toasts &amp; berries.</li>
+                <li><strong>Lunch:</strong> 180g grilled chicken breast, sweet potato or jasmine rice &amp; steamed greens.</li>
+                <li><strong>Pre-Workout:</strong> Banana + whey protein shake or rice cakes with honey.</li>
+                <li><strong>Dinner:</strong> 180g baked salmon or lean fish fillet, stir-fried veggies &amp; quinoa bowl.</li>
+              </ul>
+            </article>
+
+            <article class="nutri-card" data-diet-type="veg">
+              <span class="nutri-badge veg-badge">Vegetarian &bull; Fat Loss</span>
+              <h3>Clean Deficit Veg Plan</h3>
+              <ul class="meal-list">
+                <li><strong>Breakfast:</strong> Moong dal chilla (2) with mint chutney &amp; 200g low-fat curd.</li>
+                <li><strong>Lunch:</strong> Soya chunks (50g dry) curry with cauliflower rice &amp; spinach salad.</li>
+                <li><strong>Snack:</strong> Roasted chana + green tea + 10 almonds.</li>
+                <li><strong>Dinner:</strong> Clear vegetable &amp; tofu soup with grilled bell peppers.</li>
+              </ul>
+            </article>
+          </div>
+        </div>
+
+        <!-- Protein-Rich Foods Panel -->
+        <div class="nutri-panel" id="nutri-protein-foods">
+          <div class="protein-split-grid">
+            <div class="protein-box">
+              <h3><span class="veg-dot"></span> Vegetarian Protein Sources</h3>
+              <ul class="protein-list">
+                <li><span>Whey / Pea Protein Isolate (1 scoop)</span><strong>24–27g</strong></li>
+                <li><span>Soya Chunks / TVP (50g dry)</span><strong>26g</strong></li>
+                <li><span>Low-Fat Paneer (100g)</span><strong>18–20g</strong></li>
+                <li><span>Greek Yogurt / Hung Curd (150g)</span><strong>15g</strong></li>
+                <li><span>Firm Tofu (150g)</span><strong>18g</strong></li>
+                <li><span>Lentils / Rajma / Chickpeas (1 cup cooked)</span><strong>15–18g</strong></li>
+              </ul>
+            </div>
+            <div class="protein-box">
+              <h3><span class="nonveg-dot"></span> Non-Vegetarian Protein Sources</h3>
+              <ul class="protein-list">
+                <li><span>Chicken Breast, cooked (150g)</span><strong>45g</strong></li>
+                <li><span>Salmon / Tuna Fillet (150g)</span><strong>32–36g</strong></li>
+                <li><span>Whole Eggs (3 large)</span><strong>18g</strong></li>
+                <li><span>Egg Whites (5 large)</span><strong>18g</strong></li>
+                <li><span>Lean Turkey / Beef Sirloin (150g)</span><strong>38g</strong></li>
+                <li><span>Shrimp / Prawns (150g)</span><strong>34g</strong></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <!-- Weight Loss & Muscle Gain Tips -->
+        <div class="nutri-panel" id="nutri-goal-tips">
+          <div class="tips-split-grid">
+            <div class="tip-card">
+              <h3>Weight-Loss Nutrition Principles</h3>
+              <ul>
+                <li><strong>Smart Calorie Deficit:</strong> Aim for a sustainable 300–500 kcal deficit rather than crash dieting.</li>
+                <li><strong>Prioritize Protein &amp; Fiber:</strong> Keep protein high (1.6–2.0g/kg) and load half your plate with fibrous veggies to stay full.</li>
+                <li><strong>Watch Liquid Calories:</strong> Swap sugary sodas and creamy coffees for water, black coffee, or zero-sugar electrolytes.</li>
+                <li><strong>Consistency Over Perfection:</strong> Plan 80% nutrient-dense whole foods and allow 20% flexibility.</li>
+              </ul>
+            </div>
+            <div class="tip-card">
+              <h3>Muscle-Building Nutrition Principles</h3>
+              <ul>
+                <li><strong>Controlled Surplus:</strong> Add 250–350 kcal above maintenance to fuel hypertrophy without excess fat gain.</li>
+                <li><strong>Protein Timing:</strong> Distribute 25–40g quality protein across 4–5 meals every 3–4 hours.</li>
+                <li><strong>Carbs Fuel Training:</strong> Eat complex carbs (oats, rice, potatoes, fruit) around workouts for stronger lifts.</li>
+                <li><strong>Sleep &amp; Micronutrients:</strong> Pair nutrition with 7–9 hours of sleep for optimal muscle protein synthesis.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <!-- Hydration Panel -->
+        <div class="nutri-panel" id="nutri-hydration">
+          <div class="hydration-grid">
+            <div class="hydration-card">
+              <div class="hydro-num">35 ml/kg</div>
+              <h4>Baseline Daily Hydration</h4>
+              <p>Start with ~35 ml per kg of body weight daily, then add 500–750 ml per hour of intense gym training.</p>
+            </div>
+            <div class="hydration-card">
+              <div class="hydro-num">500 ml</div>
+              <h4>Pre-Workout Prime</h4>
+              <p>Drink 400–500 ml of water 60 minutes before training to prevent early fatigue and cramping.</p>
+            </div>
+            <div class="hydration-card">
+              <div class="hydro-num">Electrolytes</div>
+              <h4>Sweat Replacement</h4>
+              <p>During heavy HIIT or summer workouts, replenish sodium, potassium, and magnesium alongside plain water.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= TRAINING GALLERY ================= -->
+    <section id="transformations" class="section transformations-section">
+      <div class="container">
+        <div class="section-header center reveal">
+          <span class="section-eyebrow">INSIDE POWER HOUSE</span>
+          <h2 class="section-title">TRAINING <span class="text-red">GALLERY</span></h2>
+          <p class="section-subtitle">
+            Explore the training styles and focused routines that support strength, conditioning, and performance.
+          </p>
+        </div>
+
+        <div class="transform-grid">
+          <article class="transform-card reveal">
+            <div class="transform-tag">STRENGTH TRAINING</div>
+            <div class="transform-compare">
+              <div class="compare-side">
+                <img src="https://images.unsplash.com/photo-1583454110551-21f2fa2afe61?auto=format&amp;fit=crop&amp;w=900&amp;q=80" alt="Strength training with free weights" loading="lazy" />
+              </div>
+            </div>
+            <div class="transform-body">
+              <h3>Strength &amp; Hypertrophy</h3>
+              <p>Build a stronger foundation through progressive resistance, controlled technique, and focused training sessions.</p>
+            </div>
+          </article>
+
+          <article class="transform-card reveal">
+            <div class="transform-tag">CONDITIONING</div>
+            <div class="transform-compare">
+              <div class="compare-side">
+                <img src="https://images.unsplash.com/photo-1518310383802-640c2de311b2?auto=format&amp;fit=crop&amp;w=900&amp;q=80" alt="Dynamic fitness and conditioning training" loading="lazy" />
+              </div>
+            </div>
+            <div class="transform-body">
+              <h3>Cardio &amp; Endurance</h3>
+              <p>Develop stamina and consistency with purposeful cardio, interval work, and full-body conditioning.</p>
+            </div>
+          </article>
+
+          <article class="transform-card reveal">
+            <div class="transform-tag">FUNCTIONAL FITNESS</div>
+            <div class="transform-compare">
+              <div class="compare-side">
+                <img src="https://images.unsplash.com/photo-1526506118085-60ce8714f8c5?auto=format&amp;fit=crop&amp;w=900&amp;q=80" alt="Functional strength and athletic training" loading="lazy" />
+              </div>
+            </div>
+            <div class="transform-body">
+              <h3>Athletic Performance</h3>
+              <p>Improve movement quality, coordination, and power through dynamic, goal-focused training.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= TESTIMONIALS (SAMPLE REVIEWS) ================= -->
+    <section id="testimonials" class="section section-dark testimonials-section">
+      <div class="container">
+        <div class="section-header center reveal">
+          <span class="section-eyebrow">COMMUNITY VOICES (SAMPLE PREVIEW)</span>
+          <h2 class="section-title">MEMBER <span class="text-red">TESTIMONIALS</span></h2>
+          <p class="section-subtitle">
+            These cards show sample review layouts until verified POWER HOUSE member testimonials are added.
+          </p>
+        </div>
+
+        <div class="testimonials-grid">
+          <article class="review-card reveal">
+            <div class="sample-review-pill">Sample Demo Review</div>
+            <div class="review-stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+            <p class="review-quote">
+              "The equipment quality and lighting here are next-level. Having BENZ AI inside the site made planning my beginner split effortless."
+            </p>
+            <div class="review-author">
+              <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=200&q=80" alt="Sample reviewer Arjun K." loading="lazy" />
+              <div>
+                <h4>Arjun K. (Sample)</h4>
+                <span>Beginner Track &bull; Placeholder Profile</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="review-card reveal">
+            <div class="sample-review-pill">Sample Demo Review</div>
+            <div class="review-stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+            <p class="review-quote">
+              "Super clean locker rooms, motivating coaches, and the HIIT classes never get boring. Truly feels like an international gym."
+            </p>
+            <div class="review-author">
+              <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=200&q=80" alt="Sample reviewer Priya S." loading="lazy" />
+              <div>
+                <h4>Priya S. (Sample)</h4>
+                <span>Premium Member &bull; Placeholder Profile</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="review-card reveal">
+            <div class="sample-review-pill">Sample Demo Review</div>
+            <div class="review-stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+            <p class="review-quote">
+              "The strength zone has calibrated plates and zero clutter. Plus the built-in calorie and water calculators save so much guesswork."
+            </p>
+            <div class="review-author">
+              <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=200&q=80" alt="Sample reviewer Daniel M." loading="lazy" />
+              <div>
+                <h4>Daniel M. (Sample)</h4>
+                <span>Elite Member &bull; Placeholder Profile</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= BENZ AI SHOWCASE SECTION ================= -->
+    <section id="benz-ai" class="section benz-showcase-section">
+      <div class="container">
+        <div class="benz-showcase-card reveal">
+          <div class="benz-showcase-left">
+            <div class="benz-pill">
+              <span class="benz-dot"></span>
+              <span>INTEGRATED FITNESS ASSISTANT &bull; FAQ API</span>
+            </div>
+            <h2 class="section-title">MEET <span class="text-red">BENZ</span> — YOUR PERSONAL FITNESS ASSISTANT</h2>
+            <p class="benz-tagline">"Your Fitness. Your Power. Your AI."</p>
+            <p class="section-lead">
+              Need a quick beginner workout split, vegetarian high-protein meal ideas, help understanding BMI/BMR, or POWER HOUSE membership details? Chat directly with BENZ anytime.
+            </p>
+            <div class="benz-cap-grid">
+              <div class="benz-cap-item">&#128170; Custom Workout Splits</div>
+              <div class="benz-cap-item">&#129367; Veg &amp; Non-Veg Diet Ideas</div>
+              <div class="benz-cap-item">&#128202; BMI / BMR &amp; Calorie Help</div>
+              <div class="benz-cap-item">&#127947;&#65039; Gym Plans &amp; Timetables</div>
+            </div>
+            <div class="benz-showcase-actions">
+              <button type="button" class="btn btn-primary btn-lg open-benz-trigger">Launch BENZ Chat</button>
+              <button type="button" class="btn btn-outline btn-lg benz-quick-launch" data-prompt="Create My Workout Plan">Ask for a Workout Plan</button>
+            </div>
+          </div>
+
+          <div class="benz-showcase-right">
+            <div class="benz-preview-card">
+              <div class="benz-preview-head">
+                <div class="benz-avatar-lg">B</div>
+                <div>
+                  <strong>BENZ AI</strong>
+                  <span>POWER HOUSE Assistant &bull; Online</span>
+                </div>
+              </div>
+              <div class="benz-preview-bubble">
+                "Hey! I'm BENZ, your personal fitness assistant. Welcome to POWER HOUSE! 💪 How can I help you reach your fitness goals today?"
+              </div>
+              <div class="benz-preview-chips">
+                <button type="button" class="benz-quick-launch" data-prompt="Weight Loss Tips">Weight Loss Tips</button>
+                <button type="button" class="benz-quick-launch" data-prompt="Muscle Gain Tips">Muscle Gain Tips</button>
+                <button type="button" class="benz-quick-launch" data-prompt="Suggest a Diet">Suggest a Diet</button>
+                <button type="button" class="benz-quick-launch" data-prompt="Membership Details">Membership Details</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= BOOKING & CONTACT SECTION ================= -->
+    <section id="contact" class="section section-dark contact-section">
+      <div id="booking"></div>
+      <div class="container">
+        <div class="section-header center reveal">
+          <span class="section-eyebrow">GET STARTED TODAY</span>
+          <h2 class="section-title">BOOKING &amp; <span class="text-red">CONTACT</span></h2>
+          <p class="section-subtitle">
+            Enquire about memberships, book a personal trainer, register for a free trial pass, or reach our front desk.
+          </p>
+        </div>
+
+        <div class="contact-layout">
+          <!-- Interactive Tabbed Backend Forms -->
+          <div class="booking-panel reveal">
+            <div class="demo-form-banner">
+              <strong>Live Forms:</strong> Membership enquiries, trainer bookings, trial requests and messages are saved by the backend database.
+            </div>
+
+            <div class="booking-tabs" role="tablist" aria-label="Booking and Enquiry Forms">
+              <button class="booking-tab active" data-form="membership">Membership Enquiry</button>
+              <button class="booking-tab" data-form="trainer">Personal Trainer</button>
+              <button class="booking-tab" data-form="trial">Free Trial</button>
+              <button class="booking-tab" data-form="general">Contact Us</button>
+            </div>
+
+            <!-- 1. Membership Enquiry Form -->
+            <form class="booking-form active" id="form-membership" novalidate>
+              <h3>Membership Enquiry</h3>
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="mem-name">Full Name *</label>
+                  <input type="text" id="mem-name" placeholder="Your full name" required />
+                </div>
+                <div class="form-group">
+                  <label for="mem-email">Email Address *</label>
+                  <input type="email" id="mem-email" placeholder="you@example.com" required />
+                </div>
+              </div>
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="mem-phone">Phone Number *</label>
+                  <input type="tel" id="mem-phone" placeholder="+1 555 234 5678" required />
+                </div>
+                <div class="form-group">
+                  <label for="mem-plan">Preferred Plan *</label>
+                  <select id="mem-plan" required>
+                    <option value="">Select Plan...</option>
+                    <option value="Basic — Monthly">Basic — Monthly</option>
+                    <option value="Basic — Quarterly">Basic — Quarterly</option>
+                    <option value="Basic — Half-Yearly">Basic — Half-Yearly</option>
+                    <option value="Basic — Yearly">Basic — Yearly</option>
+                    <option value="Premium — Monthly">Premium — Monthly</option>
+                    <option value="Premium — Quarterly">Premium — Quarterly</option>
+                    <option value="Premium — Half-Yearly">Premium — Half-Yearly</option>
+                    <option value="Premium — Yearly">Premium — Yearly</option>
+                    <option value="Elite — Monthly">Elite — Monthly</option>
+                    <option value="Elite — Quarterly">Elite — Quarterly</option>
+                    <option value="Elite — Half-Yearly">Elite — Half-Yearly</option>
+                    <option value="Elite — Yearly">Elite — Yearly</option>
+                  </select>
+                </div>
+              </div>
+              <div class="form-group">
+                <label for="mem-goal">Fitness Goal</label>
+                <input type="text" id="mem-goal" placeholder="e.g. Muscle Gain, Weight Loss, Strength" />
+              </div>
+              <div class="form-feedback" aria-live="polite"></div>
+              <button type="submit" class="btn btn-primary btn-full">Submit Membership Enquiry</button>
+            </form>
+
+            <!-- 2. Personal Trainer Booking Form -->
+            <form class="booking-form" id="form-trainer" novalidate>
+              <h3>Personal Trainer Booking</h3>
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="pt-name">Full Name *</label>
+                  <input type="text" id="pt-name" placeholder="Your full name" required />
+                </div>
+                <div class="form-group">
+                  <label for="pt-phone">Phone Number *</label>
+                  <input type="tel" id="pt-phone" placeholder="+1 555 234 5678" required />
+                </div>
+              </div>
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="pt-coach">Select Trainer *</label>
+                  <select id="pt-coach" required>
+                    <option value="">Choose a Coach...</option>
+                    <option value="Marcus Vance — Head of Strength & Bodybuilding">Marcus Vance — Strength &amp; Bodybuilding</option>
+                    <option value="Elena Rostova — HIIT & Functional Coach">Elena Rostova — HIIT &amp; Functional</option>
+                    <option value="Vikram Nair — CrossFit & Athletic Performance">Vikram Nair — CrossFit &amp; Athletic</option>
+                    <option value="Maya Lin — Yoga, Mobility & Zumba Lead">Maya Lin — Yoga &amp; Mobility</option>
+                  </select>
+                </div>
+                <div class="form-group">
+                  <label for="pt-date">Preferred Date *</label>
+                  <input type="date" id="pt-date" required />
+                </div>
+              </div>
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="pt-time">Preferred Time Slot *</label>
+                  <select id="pt-time" required>
+                    <option value="07:00 AM">07:00 AM – 08:00 AM</option>
+                    <option value="10:00 AM">10:00 AM – 11:00 AM</option>
+                    <option value="05:00 PM">05:00 PM – 06:00 PM</option>
+                    <option value="07:00 PM">07:00 PM – 08:00 PM</option>
+                  </select>
+                </div>
+                <div class="form-group">
+                  <label for="pt-email">Email Address *</label>
+                  <input type="email" id="pt-email" placeholder="you@example.com" required />
+                </div>
+              </div>
+              <div class="form-feedback" aria-live="polite"></div>
+              <button type="submit" class="btn btn-primary btn-full">Request Trainer Session</button>
+            </form>
+
+            <!-- 3. Free Trial Registration -->
+            <form class="booking-form" id="form-trial" novalidate>
+              <h3>Free 1-Day Trial Pass Registration</h3>
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="trial-name">Full Name *</label>
+                  <input type="text" id="trial-name" placeholder="Your full name" required />
+                </div>
+                <div class="form-group">
+                  <label for="trial-email">Email Address *</label>
+                  <input type="email" id="trial-email" placeholder="you@example.com" required />
+                </div>
+              </div>
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="trial-phone">Phone Number *</label>
+                  <input type="tel" id="trial-phone" placeholder="+1 555 234 5678" required />
+                </div>
+                <div class="form-group">
+                  <label for="trial-date">Visit Date *</label>
+                  <input type="date" id="trial-date" required />
+                </div>
+              </div>
+              <div class="form-group">
+                <label for="trial-program">Program to Try</label>
+                <select id="trial-program">
+                  <option value="Full Gym Floor Access">Full Gym Floor Access</option>
+                  <option value="HIIT / CrossFit Session">HIIT / CrossFit Session</option>
+                  <option value="Strength & Weight Training">Strength &amp; Weight Training</option>
+                  <option value="Yoga / Zumba Studio">Yoga / Zumba Studio</option>
+                </select>
+              </div>
+              <div class="form-feedback" aria-live="polite"></div>
+              <button type="submit" class="btn btn-primary btn-full">Claim Free Trial Pass</button>
+            </form>
+
+            <!-- 4. General Contact Form -->
+            <form class="booking-form" id="form-general" novalidate>
+              <h3>Send Us a Message</h3>
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="con-name">Your Name *</label>
+                  <input type="text" id="con-name" placeholder="Your full name" required />
+                </div>
+                <div class="form-group">
+                  <label for="con-email">Email Address *</label>
+                  <input type="email" id="con-email" placeholder="you@example.com" required />
+                </div>
+              </div>
+              <div class="form-group">
+                <label for="con-subject">Subject *</label>
+                <input type="text" id="con-subject" placeholder="Corporate plans, partnerships, feedback..." required />
+              </div>
+              <div class="form-group">
+                <label for="con-msg">Message *</label>
+                <textarea id="con-msg" rows="4" placeholder="How can our team assist you?" required></textarea>
+              </div>
+              <div class="form-feedback" aria-live="polite"></div>
+              <button type="submit" class="btn btn-primary btn-full">Send Message</button>
+            </form>
+          </div>
+
+          <!-- Contact Info & Map Placeholder -->
+          <div class="contact-info-panel reveal">
+            <div class="info-card">
+              <h3>POWER HOUSE Flagship Club</h3>
+              <ul class="contact-details-list">
+                <li>
+                  <span class="ci-icon" aria-hidden="true">&#128205;</span>
+                  <div>
+                    <strong>Gym Address (Placeholder)</strong>
+                    <p>742 Apex Performance Blvd, Metro District, Suite 100</p>
+                  </div>
+                </li>
+                <li>
+                  <span class="ci-icon" aria-hidden="true">&#128222;</span>
+                  <div>
+                    <strong>Phone (Placeholder)</strong>
+                    <p>+1 (555) 019-4820</p>
+                  </div>
+                </li>
+                <li>
+                  <span class="ci-icon" aria-hidden="true">&#9993;&#65039;</span>
+                  <div>
+                    <strong>Email (Placeholder)</strong>
+                    <p>concierge@powerhouse-fitness.example</p>
+                  </div>
+                </li>
+                <li>
+                  <span class="ci-icon" aria-hidden="true">&#128338;</span>
+                  <div>
+                    <strong>Operating Hours</strong>
+                    <p>Mon–Sat: 5:00 AM – 11:00 PM &bull; Sun: 6:00 AM – 9:00 PM</p>
+                  </div>
+                </li>
+              </ul>
+
+              <div class="social-row">
+                <a href="#contact" class="social-chip" aria-label="Instagram Placeholder">Instagram</a>
+                <a href="#contact" class="social-chip" aria-label="YouTube Placeholder">YouTube</a>
+                <a href="#contact" class="social-chip" aria-label="Facebook Placeholder">Facebook</a>
+                <a href="#contact" class="social-chip" aria-label="X Twitter Placeholder">X / Twitter</a>
+              </div>
+            </div>
+
+            <div class="map-placeholder">
+              <div class="map-grid-bg"></div>
+              <div class="map-pin">
+                <span class="pin-pulse"></span>
+                <span class="pin-dot"></span>
+              </div>
+              <div class="map-info">
+                <span class="map-badge">INTERACTIVE MAP PLACEHOLDER</span>
+                <h4>POWER HOUSE Athletic Arena</h4>
+                <p>Embed Google Maps / Mapbox coordinates here when deploying.</p>
+                <button type="button" class="btn btn-outline btn-sm" id="copy-address-btn">Copy Address</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= FAQ & NEWSLETTER ================= -->
+    <section id="faq" class="section faq-section">
+      <div class="container">
+        <div class="faq-newsletter-grid">
+          <div class="faq-col reveal">
+            <span class="section-eyebrow">COMMON QUESTIONS</span>
+            <h2 class="section-title">FREQUENTLY ASKED <span class="text-red">QUESTIONS</span></h2>
+
+            <div class="faq-list" id="faq-list">
+              <div class="faq-item active">
+                <button class="faq-question" aria-expanded="true">
+                  <span>Is POWER HOUSE suitable for complete beginners?</span>
+                  <span class="faq-icon">+</span>
+                </button>
+                <div class="faq-answer">
+                  <p>Yes! Every member receives an onboarding orientation, access to our Beginner Training track, friendly floor coaches, and 24/7 guidance from BENZ AI to learn exercises safely.</p>
+                </div>
+              </div>
+
+              <div class="faq-item">
+                <button class="faq-question" aria-expanded="false">
+                  <span>Can I try the gym before choosing a membership plan?</span>
+                  <span class="faq-icon">+</span>
+                </button>
+                <div class="faq-answer">
+                  <p>Absolutely. Use the Free Trial tab in our Booking &amp; Contact section to register for a 1-day guest pass and tour all training zones.</p>
+                </div>
+              </div>
+
+              <div class="faq-item">
+                <button class="faq-question" aria-expanded="false">
+                  <span>What can BENZ AI help me with?</span>
+                  <span class="faq-icon">+</span>
+                </button>
+                <div class="faq-answer">
+                  <p>BENZ is your personal fitness assistant inside POWER HOUSE. It helps with workout splits, fat-loss and muscle-gain guidance, veg/non-veg meal ideas, BMI/BMR explanations, and gym info. Currently BENZ answers common gym questions through the POWER HOUSE backend FAQ service.</p>
+                </div>
+              </div>
+
+              <div class="faq-item">
+                <button class="faq-question" aria-expanded="false">
+                  <span>Are Personal Training sessions included in memberships?</span>
+                  <span class="faq-icon">+</span>
+                </button>
+                <div class="faq-answer">
+                  <p>Premium includes 2 starter PT sessions per quarter, and Elite includes 4 dedicated 1-on-1 sessions every month. Additional PT packages can be booked anytime.</p>
+                </div>
+              </div>
+
+              <div class="faq-item">
+                <button class="faq-question" aria-expanded="false">
+                  <span>Are the fitness calculators medically certified?</span>
+                  <span class="faq-icon">+</span>
+                </button>
+                <div class="faq-answer">
+                  <p>Our BMI, BMR, TDEE, Ideal Weight, and Water Intake calculators use standard sports science formulas for general estimates and educational planning, not medical diagnosis.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="newsletter-col reveal">
+            <div class="newsletter-card">
+              <span class="section-eyebrow">WEEKLY PERFORMANCE BRIEF</span>
+              <h3>JOIN THE POWER HOUSE <span class="text-red">NEWSLETTER</span></h3>
+              <p>Receive weekly training blueprints, high-protein recipes, class updates, and exclusive membership offers.</p>
+              <form id="newsletter-form" class="newsletter-form" novalidate>
+                <label for="newsletter-email" class="sr-only">Email Address</label>
+                <input type="email" id="newsletter-email" placeholder="Enter your email address..." required />
+                <button type="submit" class="btn btn-primary btn-full">Subscribe Now</button>
+                <div class="form-feedback" id="newsletter-feedback" aria-live="polite"></div>
+              </form>
+              <p class="newsletter-note">Newsletter subscriptions are saved by the backend. Automated email campaigns are not configured.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="#home" class="brand-logo">
+          <span class="brand-text">POWER <span>HOUSE</span></span>
+        </a>
+        <p>Build your strongest version inside an international-standard athletic club powered by elite coaches and BENZ AI.</p>
+      </div>
+      <div>
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="#about">About Us</a></li>
+          <li><a href="#programs">Fitness Programs</a></li>
+          <li><a href="#trainers">Trainers</a></li>
+          <li><a href="#membership">Membership</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Performance</h4>
+        <ul>
+          <li><a href="#facilities">Facilities</a></li>
+          <li><a href="#timetable">Timetable</a></li>
+          <li><a href="#calculators">Calculators</a></li>
+          <li><a href="#nutrition">Nutrition Hub</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Assistant &amp; Support</h4>
+        <ul>
+          <li><a href="#benz-ai" data-open-benz="true">BENZ AI Assistant</a></li>
+          <li><a href="#contact">Booking &amp; Contact</a></li>
+          <li><a href="#faq">FAQ</a></li>
+          <li><a href="#transformations">Training Gallery</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container footer-bottom-inner">
+        <p>&copy; <span id="current-year">2026</span> POWER HOUSE Fitness. All rights reserved. Sample pricing and illustrative preview content shown.</p>
+        <p>Powered by <strong>BENZ AI</strong> &mdash; <em>"Your Fitness. Your Power. Your AI."</em></p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ================= FLOATING ACTION CONTROLS ================= -->
+  <!-- WhatsApp Floating Contact Button (Left side to stay balanced & clear of BENZ) -->
+  <a
+    href="https://wa.me/15550194820?text=Hi%20POWER%20HOUSE!%20I%20would%20like%20to%20know%20more%20about%20memberships."
+    target="_blank"
+    rel="noopener noreferrer"
+    class="whatsapp-float"
+    aria-label="Contact POWER HOUSE on WhatsApp (Placeholder)"
+    title="Chat on WhatsApp (Placeholder Number)"
+  >
+    <svg viewBox="0 0 32 32" width="24" height="24" fill="currentColor" aria-hidden="true">
+      <path d="M16.01 3C8.83 3 3 8.83 3 16.01c0 2.29.6 4.53 1.74 6.5L3 29l6.65-1.72a12.95 12.95 0 006.36 1.66h.01c7.17 0 12.99-5.83 12.99-12.99C29 8.83 23.18 3 16.01 3zm7.56 18.42c-.32.9-1.88 1.72-2.61 1.83-.66.1-1.5.14-2.42-.15-.56-.18-1.28-.41-2.2-.81-3.88-1.68-6.41-5.58-6.6-5.84-.19-.26-1.58-2.1-1.58-4.01 0-1.91 1-2.85 1.36-3.24.36-.39.78-.49 1.04-.49.26 0 .52 0 .75.01.24.01.56-.09.88.67.32.78 1.1 2.68 1.19 2.88.1.2.16.43.03.69-.13.26-.19.42-.39.65-.19.23-.41.51-.58.68-.19.19-.39.4-.17.78.23.39 1 1.65 2.15 2.68 1.48 1.32 2.72 1.73 3.11 1.92.39.19.62.16.85-.1.23-.26.98-1.14 1.24-1.53.26-.39.52-.32.88-.19.36.13 2.27 1.07 2.66 1.26.39.19.65.29.75.45.1.16.1.94-.22 1.84z"/>
+    </svg>
+    <span class="wa-label">WhatsApp</span>
+  </a>
+
+  <!-- Back to Top Button -->
+  <button id="back-to-top" class="back-to-top" aria-label="Back to Top" title="Back to Top">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M18 15l-6-6-6 6"/></svg>
+  </button>
+
+  <!-- ================= BENZ AI FLOATING CHATBOT ================= -->
+  <button id="benz-fab" class="benz-fab" aria-label="Open BENZ AI Personal Fitness Assistant" aria-expanded="false">
+    <span class="benz-fab-ring" aria-hidden="true"></span>
+    <span class="benz-fab-icon" aria-hidden="true">
+      <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2">
+        <path d="M12 2a7 7 0 0 1 7 7v1a4 4 0 0 1-1.5 3.12L17 17l-3.5-1.5H12a7 7 0 0 1-7-7V9a7 7 0 0 1 7-7z"/>
+        <circle cx="9.5" cy="9" r="1" fill="currentColor"/>
+        <circle cx="14.5" cy="9" r="1" fill="currentColor"/>
+        <path d="M9.5 12.2c.8.6 1.6.8 2.5.8s1.7-.2 2.5-.8" stroke-linecap="round"/>
+      </svg>
+    </span>
+    <span class="benz-fab-text">BENZ</span>
+  </button>
+
+  <aside id="benz-window" class="benz-window" role="dialog" aria-label="BENZ Personal Fitness Assistant" aria-hidden="true">
+    <header class="benz-header">
+      <div class="benz-identity">
+        <div class="benz-avatar" aria-hidden="true">
+          <span>B</span>
+          <span class="benz-status-dot"></span>
+        </div>
+        <div>
+          <div class="benz-title-row">
+            <strong>BENZ</strong>
+            <span class="benz-mode-badge">FAQ API</span>
+          </div>
+          <p class="benz-subtitle">Your Personal Fitness Assistant</p>
+        </div>
+      </div>
+
+      <div class="benz-controls">
+        <button id="benz-clear" class="benz-ctrl-btn" title="Clear Chat" aria-label="Clear Chat">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="3 6 5 6 21 6"/><path d="M19 6l-1 14H6L5 6"/><path d="M10 11v6M14 11v6"/></svg>
+        </button>
+        <button id="benz-minimize" class="benz-ctrl-btn" title="Minimize" aria-label="Minimize Chat">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="5" y1="12" x2="19" y2="12"/></svg>
+        </button>
+        <button id="benz-close" class="benz-ctrl-btn" title="Close" aria-label="Close Chat">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+        </button>
+      </div>
+    </header>
+
+    <div class="benz-tagline-bar">
+      <span>"Your Fitness. Your Power. Your AI."</span>
+    </div>
+
+    <div id="benz-messages" class="benz-messages" aria-live="polite">
+      <!-- Chat messages injected dynamically by script.js -->
+    </div>
+
+    <div class="benz-quick-bar" id="benz-quick-bar" aria-label="Quick Chat Suggestions">
+      <button type="button" class="benz-chip" data-query="Create My Workout Plan">Create My Workout Plan</button>
+      <button type="button" class="benz-chip" data-query="Weight Loss Tips">Weight Loss Tips</button>
+      <button type="button" class="benz-chip" data-query="Muscle Gain Tips">Muscle Gain Tips</button>
+      <button type="button" class="benz-chip" data-query="Suggest a Diet">Suggest a Diet</button>
+      <button type="button" class="benz-chip" data-query="Calculate My BMI">Calculate My BMI</button>
+      <button type="button" class="benz-chip" data-query="Membership Details">Membership Details</button>
+      <button type="button" class="benz-chip" data-query="Talk About Gym Programs">Talk About Gym Programs</button>
+    </div>
+
+    <form id="benz-input-form" class="benz-input-area" autocomplete="off">
+      <label for="benz-input" class="sr-only">Ask BENZ a fitness question</label>
+      <input
+        type="text"
+        id="benz-input"
+        placeholder="Ask BENZ about workouts, diet, BMI, plans..."
+        maxlength="400"
+      />
+      <button type="submit" id="benz-send" class="benz-send-btn" aria-label="Send message">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+      </button>
+    </form>
+
+    <div class="benz-footer-note">
+      Backend-connected fitness assistant &bull; POWER HOUSE FAQ API
+    </div>
+  </aside>
+
+  <!-- ================= REUSABLE MODALS ================= -->
+  <!-- Program Detail Modal -->
+  <div id="program-modal" class="modal" role="dialog" aria-modal="true" aria-hidden="true" aria-labelledby="modal-program-title">
+    <div class="modal-backdrop" data-close-modal="true"></div>
+    <div class="modal-card">
+      <button class="modal-close" data-close-modal="true" aria-label="Close Modal">&times;</button>
+      <div id="program-modal-content"></div>
+    </div>
+  </div>
+
+  <!-- Facility Lightbox Modal -->
+  <div id="gallery-modal" class="modal" role="dialog" aria-modal="true" aria-hidden="true" aria-labelledby="gallery-modal-title">
+    <div class="modal-backdrop" data-close-modal="true"></div>
+    <div class="modal-card modal-gallery-card">
+      <button class="modal-close" data-close-modal="true" aria-label="Close Gallery Preview">&times;</button>
+      <img id="gallery-modal-img" src="" alt="" />
+      <div class="gallery-modal-caption">
+        <h3 id="gallery-modal-title"></h3>
+        <p id="gallery-modal-desc"></p>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

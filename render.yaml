@@ -1,0 +1,28 @@
+services:
+  - type: web
+    name: power-house-gym
+    runtime: python
+    buildCommand: pip install -r requirements.txt
+    startCommand: uvicorn backend.main:app --host 0.0.0.0 --port $PORT
+    healthCheckPath: /api/health
+    envVars:
+      - key: ADMIN_API_KEY
+        sync: false
+      - key: OPENAI_API_KEY
+        sync: false
+      - key: BENZ_MODEL
+        value: gpt-6-luna
+      - key: BENZ_RATE_LIMIT_PER_MINUTE
+        value: "20"
+      - key: DATABASE_PATH
+        value: data/power_house.db
+      - key: CHROMA_DB_PATH
+        value: data/chroma
+      - key: RAG_EMBEDDING_MODEL
+        value: text-embedding-3-small
+      - key: RAG_CHUNK_SIZE
+        value: "900"
+      - key: RAG_CHUNK_OVERLAP
+        value: "150"
+      - key: RAG_TOP_K
+        value: "4"
